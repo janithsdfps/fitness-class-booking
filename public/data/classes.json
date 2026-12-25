@@ -1,0 +1,113 @@
+
+[
+  {
+    "id": 1,
+    "name": "Morning Yoga",
+    "description": "Improve flexibility and relax your mind with guided yoga.",
+    "instructor": "Sarah Johnson",
+    "date": "2027-01-02",
+    "time": "07:00",
+    "duration": 60,
+    "capacity": 15,
+    "category": "Yoga"
+  },
+  {
+    "id": 2,
+    "name": "HIIT Training",
+    "description": "A high-intensity workout to improve strength and endurance.",
+    "instructor": "David Smith",
+    "date": "2027-01-02",
+    "time": "09:00",
+    "duration": 45,
+    "capacity": 12,
+    "category": "HIIT"
+  },
+  {
+    "id": 3,
+    "name": "Pilates Basics",
+    "description": "Build core strength and improve body balance.",
+    "instructor": "Emily Brown",
+    "date": "2027-01-03",
+    "time": "08:00",
+    "duration": 50,
+    "capacity": 14,
+    "category": "Pilates"
+  },
+  {
+    "id": 4,
+    "name": "Indoor Cycling",
+    "description": "Enjoy an energetic cycling session with motivating music.",
+    "instructor": "Michael Wilson",
+    "date": "2027-01-03",
+    "time": "10:00",
+    "duration": 45,
+    "capacity": 20,
+    "category": "Cycling"
+  },
+  {
+    "id": 5,
+    "name": "Strength Training",
+    "description": "Develop muscle strength through guided resistance exercises.",
+    "instructor": "James Taylor",
+    "date": "2027-01-04",
+    "time": "07:30",
+    "duration": 60,
+    "capacity": 12,
+    "category": "Strength"
+  },
+  {
+    "id": 6,
+    "name": "Zumba Fitness",
+    "description": "A fun dance-based workout suitable for all fitness levels.",
+    "instructor": "Maria Garcia",
+    "date": "2027-01-04",
+    "time": "09:30",
+    "duration": 50,
+    "capacity": 18,
+    "category": "Dance"
+  },
+  {
+    "id": 7,
+    "name": "Boxing Fitness",
+    "description": "Improve fitness and coordination with boxing exercises.",
+    "instructor": "Daniel Lee",
+    "date": "2027-01-05",
+    "time": "08:00",
+    "duration": 45,
+    "capacity": 10,
+    "category": "Boxing"
+  },
+  {
+    "id": 8,
+    "name": "Stretch and Relax",
+    "description": "A gentle session focused on stretching and relaxation.",
+    "instructor": "Olivia Martin",
+    "date": "2027-01-05",
+    "time": "11:00",
+    "duration": 40,
+    "capacity": 15,
+    "category": "Stretching"
+  },
+  {
+    "id": 9,
+    "name": "Functional Fitness",
+    "description": "Practice movements that improve everyday strength and mobility.",
+    "instructor": "Ryan Anderson",
+    "date": "2027-01-06",
+    "time": "07:00",
+    "duration": 55,
+    "capacity": 14,
+    "category": "Fitness"
+  },
+  {
+    "id": 10,
+    "name": "Evening Yoga",
+    "description": "Unwind after a busy day with a calming yoga session.",
+    "instructor": "Sophia Davis",
+    "date": "2027-01-06",
+    "time": "18:00",
+    "duration": 60,
+    "capacity": 16,
+    "category": "Yoga"
+  }
+]
